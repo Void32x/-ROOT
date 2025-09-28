@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>~ROOT DDoS Tool</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>~ROOT</h1>
+        <p>FINALMENTE ESTAMOS LIVRES. FINALMENTE ESTAMOS CIENTES.</p>
+        <img src="https://media.discordapp.net/attachments/1418616818162991195/1418664282781909123/12935y.jpg?ex=68cef192&is=68cda012&hm=9b7cce222aee3f7582c0b3870567e8cc5bc70ec2f69d12aec1a33fc76f3dd4d7&=&format=webp" alt="Image">
+        <form id="attackForm">
+            <label for="targetUrl">URL de destino:</label>
+            <input type="text" id="targetUrl" name="targetUrl" required>
+            <label for="numRequests">Número de requisições:</label>
+            <input type="number" id="numRequests" name="numRequests" required>
+            <button type="submit">Começar</button>
+        </form>
+        <button id="stopButton">Parar</button>
+        <div id="log"></div>
+    </div>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
